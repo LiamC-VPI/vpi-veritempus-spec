@@ -7,7 +7,26 @@ Files are hashed locally in-browser via WebCrypto `SHA-256` and anchored onto Bi
 
 ---
 
-### VPI Sovereign Ecosystem
+### Quick Verification & CLI Usage
+
+```bash
+git clone https://github.com/LiamC-VPI/vpi-veritempus-spec.git
+cd vpi-veritempus-spec
+python3 verify_ots.py sample_record.txt sample_record.txt.ots
+```
+
+### Stamp Any Local File (Zero File Upload — Only 64-Char SHA-256 Leaves Your Machine)
+
+```bash
+# Free OpenTimestamps calendar anchoring:
+python3 veritempus_cli.py stamp sample_record.txt
+
+# Or with your VeriTempus API key (veritempus.com):
+export VERITEMPUS_API_KEY="vt_your_api_key"
+python3 veritempus_cli.py stamp sample_record.txt
+```
+
+## VPI Sovereign Ecosystem
 
 | Service | Live Endpoint | Focus |
 | :--- | :--- | :--- |
